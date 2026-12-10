@@ -11,7 +11,7 @@ MISE EN LIGNE (GitHub Pages, gratuit, environ 10 minutes)
    et le dossier icons), puis "Commit changes".
 3. "Settings" > "Pages" > Source : "Deploy from a branch" > branche "main",
    dossier "/ (root)" > Save. Après 1 à 2 minutes, l'adresse est :
-       https://VOTRE-IDENTIFIANT.github.io/evs/
+       https://fred94-droid.github.io/EVS/
 4. Envoyer ce lien aux collègues.
 
 INSTALLATION
